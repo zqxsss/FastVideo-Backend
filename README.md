@@ -1,13 +1,9 @@
-# FastVideo Backend
 
-> 本项目是 FastVideo 平台的后端服务系统。
 
 ## ℹ️ 说明 / About
 
 本项目基于 [New API](https://github.com/QuantumNous/new-api) 进行二次开发。
 我们在原项目的基础上进行了以下修改以适配我们的业务需求：
-*   定制了 UI 界面与品牌标识。
-*   优化了部分计费逻辑与分组策略。
 *   精简了不必要的模块。
 
 **开源协议 / License**: [AGPL-3.0](./LICENSE)
@@ -16,9 +12,9 @@
 
 ## ⚠️ 免责声明 / Disclaimer
 
-1.  本项目仅供技术研究与 FastVideo 内部业务使用。
-2.  本项目遵循 AGPL v3 开源协议，原代码版权归 [New API Team](https://github.com/QuantumNous/new-api) 所有。
-3.  使用者必须在遵循 OpenAI 的 [使用条款](https://openai.com/policies/terms-of-use) 以及**法律法规**的情况下使用，不得用于非法用途。
+1.  本项目遵循 AGPL v3 开源协议，原代码版权归 [New API Team](https://github.com/QuantumNous/new-api) 所有。
+2.  使用者必须在遵循 OpenAI 的 [使用条款](https://openai.com/policies/terms-of-use) 以及**法律法规**的情况下使用，不得用于非法用途。
+3.  本项目为开源项目，使用者需自行承担使用风险。
 
 ---
 
