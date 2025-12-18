@@ -1,21 +1,4 @@
-/*
-Copyright (C) 2025 QuantumNous
 
-This program is free software: you can redistribute it and/or modify
-it under the terms of the GNU Affero General Public License as
-published by the Free Software Foundation, either version 3 of the
-License, or (at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
-GNU Affero General Public License for more details.
-
-You should have received a copy of the GNU Affero General Public License
-along with this program. If not, see <https://www.gnu.org/licenses/>.
-
-For commercial licensing, please contact support@quantumnous.com
-*/
 
 import React, { useContext, useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
@@ -449,16 +432,16 @@ const LoginForm = () => {
 
   const renderOAuthOptions = () => {
     return (
-      <div className='flex flex-col items-center'>
+      <div className='flex flex-col items-center apitu-hero-bg min-h-screen py-10 w-full'>
         <div className='w-full max-w-md'>
           <div className='flex items-center justify-center mb-6 gap-2'>
             <img src={logo} alt='Logo' className='h-10 rounded-full' />
-            <Title heading={3} className='!text-gray-800'>
+            <Title heading={3} className='apitu-hero-title-main'>
               {systemName}
             </Title>
           </div>
 
-          <Card className='border-0 !rounded-2xl overflow-hidden'>
+          <Card className='border border-white/10 !rounded-3xl overflow-hidden bg-black/40 backdrop-blur-md'>
             <div className='flex justify-center pt-6 pb-2'>
               <Title heading={3} className='text-gray-800 dark:text-gray-200'>
                 {t('登 录')}
@@ -631,6 +614,22 @@ const LoginForm = () => {
                   </Text>
                 </div>
               )}
+
+              {/* New API 版权声明 - LICENSE 要求保留品牌标识和版权信息 */}
+              <div className='mt-4 pt-3 border-t border-gray-100'>
+                <div className='flex items-center justify-center gap-1.5 text-[#999] text-[10px]'>
+                  <span>Powered by</span>
+                  <a
+                    href='https://github.com/QuantumNous/new-api'
+                    target='_blank'
+                    rel='noopener noreferrer'
+                    className='text-[#999] hover:text-[#666] transition-colors no-underline hover:underline'
+                    title='New API - AI Gateway & Management System'
+                  >
+                    New API
+                  </a>
+                </div>
+              </div>
             </div>
           </Card>
         </div>
@@ -640,20 +639,27 @@ const LoginForm = () => {
 
   const renderEmailLoginForm = () => {
     return (
-      <div className='flex flex-col items-center'>
+      <div className='flex flex-col items-center apitu-hero-bg min-h-screen py-10 w-full'>
         <div className='w-full max-w-md'>
           <div className='flex items-center justify-center mb-6 gap-2'>
-            <img src={logo} alt='Logo' className='h-10 rounded-full' />
-            <Title heading={3}>{systemName}</Title>
+            <div className='w-10 h-10'>
+              <div className='apitu-logo-mark'>
+                <span className='apitu-logo-letter'>A</span>
+              </div>
+            </div>
+            <Title heading={3} className='apitu-hero-title-main'>
+              APItu
+            </Title>
           </div>
 
+          {/* 登录表单卡片保持原有白色样式，仅单独调整标题对比度 */}
           <Card className='border-0 !rounded-2xl overflow-hidden'>
             <div className='flex justify-center pt-6 pb-2'>
-              <Title heading={3} className='text-gray-800 dark:text-gray-200'>
+              <Title heading={3} className='text-gray-800'>
                 {t('登 录')}
               </Title>
             </div>
-            <div className='px-2 py-8'>
+            <div className='px-4 py-8'>
               {status.passkey_login && passkeySupported && (
                 <Button
                   theme='outline'
@@ -727,7 +733,7 @@ const LoginForm = () => {
                 <div className='space-y-2 pt-2'>
                   <Button
                     theme='solid'
-                    className='w-full !rounded-full'
+                    className='w-full !rounded-full apitu-login-btn'
                     type='primary'
                     htmlType='submit'
                     onClick={handleSubmit}
@@ -872,7 +878,7 @@ const LoginForm = () => {
   };
 
   return (
-    <div className='relative overflow-hidden bg-gray-100 flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8'>
+    <div className='relative overflow-hidden apitu-hero-bg flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8'>
       {/* 背景模糊晕染球 */}
       <div
         className='blur-ball blur-ball-indigo'

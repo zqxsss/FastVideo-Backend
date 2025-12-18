@@ -751,6 +751,101 @@ html.dark .with-pastel-balls::before {
   background: transparent;
 }
 
+/* ==================== Apitu Hero 样式（参考 UI/Landing） ==================== */
+.apitu-hero-bg {
+  min-height: 100vh;
+  color: #ffffff;
+  background-color: #cfb5b5;
+  background-image: radial-gradient(circle at 50% 0%, #fefdff 0%, #050505 60%);
+}
+
+.apitu-hero-title-main {
+  color: #f9f5ff; /* 近似纯白带一点紫感 */
+}
+
+.apitu-hero-title-highlight {
+  background: linear-gradient(90deg, #a855f7, #ec4899, #38bdf8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.apitu-hero-desc-main {
+  color: #e9d5ff; /* 浅紫 */
+}
+
+.apitu-hero-desc-sub {
+  color: #c4b5fd; /* 更浅一点的紫色 */
+}
+
+.apitu-hero-subtext {
+  color: #a5b4fc; /* Indigo/slate 混合感 */
+}
+
+.apitu-hero-button-primary {
+  background: linear-gradient(90deg, #8b5cf6, #ec4899, #38bdf8);
+  border: none;
+  box-shadow: 0 0 30px rgba(139, 92, 246, 0.7);
+}
+
+.apitu-hero-button-primary:hover {
+  filter: brightness(1.05);
+}
+
+.apitu-hero-models-label {
+  color: #f9fafb !important;
+  font-weight: 600;
+}
+
+.apitu-hero-models-item {
+  color: #e5e7eb;
+}
+
+/* ==================== Apitu 顶部 Logo 样式 ==================== */
+.apitu-logo-mark {
+  width: 100%;
+  height: 100%;
+  border-radius: 14px;
+  background: radial-gradient(circle at 0% 0%, #f97316 0%, #e11d48 20%, #8b5cf6 55%, #22d3ee 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 18px rgba(129, 140, 248, 0.7);
+}
+
+.apitu-logo-letter {
+  font-size: 18px;
+  font-weight: 800;
+  color: #f9fafb;
+  text-shadow: 0 0 8px rgba(15, 23, 42, 0.9);
+}
+
+/* 顶部文字 / 导航颜色增强，适配深色背景 */
+.apitu-header-title {
+  color: #f9fafb !important;
+}
+
+.apitu-header-link {
+  color: #e5e7eb;
+}
+
+.apitu-header-link:hover {
+  color: #ffffff;
+}
+
+/* 顶部登录按钮高亮样式 */
+.apitu-login-btn {
+  background-image: linear-gradient(90deg, #8b5cf6, #ec4899, #38bdf8) !important;
+  border: none !important;
+  box-shadow: 0 0 18px rgba(168, 85, 247, 0.7);
+  border-radius: 9999px !important;
+  padding-inline: 18px !important;
+}
+
+.apitu-login-btn span {
+  color: #f9fafb !important;
+}
+
 @media (max-width: 767px) {
   .table-scroll-card {
     height: calc(100vh - 77px);

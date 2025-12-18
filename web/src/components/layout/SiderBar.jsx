@@ -186,6 +186,7 @@ const SiderBar = ({ onNavigate = () => {} }) => {
     return filteredItems;
   }, [isAdmin(), isRoot(), t, isModuleVisible]);
 
+  // 仅保留「操练场」，隐藏「聊天」分组
   const chatMenuItems = useMemo(() => {
     const items = [
       {
@@ -193,21 +194,16 @@ const SiderBar = ({ onNavigate = () => {} }) => {
         itemKey: 'playground',
         to: '/playground',
       },
-      {
-        text: t('聊天'),
-        itemKey: 'chat',
-        items: chatItems,
-      },
+      // 不再渲染「聊天」分组
     ];
 
-    // 根据配置过滤项目
     const filteredItems = items.filter((item) => {
       const configVisible = isModuleVisible('chat', item.itemKey);
       return configVisible;
     });
 
     return filteredItems;
-  }, [chatItems, t, isModuleVisible]);
+  }, [t, isModuleVisible]);
 
   // 更新路由映射，添加聊天路由
   const updateRouterMapWithChats = (chats) => {

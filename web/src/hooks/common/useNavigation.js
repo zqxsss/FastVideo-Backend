@@ -21,13 +21,13 @@ import { useMemo } from 'react';
 
 export const useNavigation = (t, docsLink, headerNavModules) => {
   const mainNavLinks = useMemo(() => {
-    // 默认配置，如果没有传入配置则显示所有模块
+    // 默认配置：仅保留「首页」和「控制台」，隐藏「模型广场 / 文档 / 关于」
     const defaultModules = {
       home: true,
       console: true,
-      pricing: true,
-      docs: true,
-      about: true,
+      pricing: false,
+      docs: false,
+      about: false,
     };
 
     // 使用传入的配置或默认配置
@@ -66,8 +66,11 @@ export const useNavigation = (t, docsLink, headerNavModules) => {
       },
     ];
 
-    // 根据配置过滤导航链接
+    // 根据配置过滤导航链接（强制隐藏 pricing/docs/about）
     return allLinks.filter((link) => {
+      if (['pricing', 'docs', 'about'].includes(link.itemKey)) {
+        return false;
+      }
       if (link.itemKey === 'docs') {
         return docsLink && modules.docs;
       }

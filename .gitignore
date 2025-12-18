@@ -9,6 +9,9 @@ build
 logs
 web/dist
 .env
+.env.local
+.env.*.local
+*.local
 one-api
 new-api
 /__debug_bin*
@@ -22,3 +25,15 @@ web/bun.lock
 electron/node_modules
 electron/dist
 data/
+
+# 敏感配置文件
+config.local.*
+*.secret
+*.key
+*.pem
+*.p12
+*.jks
+
+# 日志文件
+*.log
+logs/

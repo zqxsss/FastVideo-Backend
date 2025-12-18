@@ -42,22 +42,7 @@ const ActionButtons = ({
 }) => {
   return (
     <div className='flex items-center gap-2 md:gap-3'>
-      <NewYearButton isNewYear={isNewYear} />
-
-      <NotificationButton
-        unreadCount={unreadCount}
-        onNoticeOpen={onNoticeOpen}
-        t={t}
-      />
-
-      <ThemeToggle theme={theme} onThemeToggle={onThemeToggle} t={t} />
-
-      <LanguageSelector
-        currentLang={currentLang}
-        onLanguageChange={onLanguageChange}
-        t={t}
-      />
-
+      {/* 隐藏新年彩蛋、通知、主题切换、多语言切换，仅保留用户相关区域 */}
       <UserArea
         userState={userState}
         isLoading={isLoading}

@@ -477,6 +477,35 @@ const RegisterForm = () => {
                   </Link>
                 </Text>
               </div>
+
+              <div className='mt-4 pt-3 border-t border-gray-100'>
+                <div className='flex flex-col items-center gap-2'>
+                  {/* 你的 GitHub 仓库链接 */}
+                  <a
+                    href={import.meta.env.VITE_GITHUB_REPO_URL || 'https://github.com/zqxsss/FastVideo-Backend'}
+                    target='_blank'
+                    rel='noopener noreferrer'
+                    className='flex items-center gap-1.5 text-[#999] hover:text-[#666] transition-colors text-[11px] no-underline hover:underline'
+                    title='Open Source Project'
+                  >
+                    <IconGithubLogo size='small' style={{ fontSize: '12px', width: '12px', height: '12px' }} />
+                    <span>GitHub</span>
+                  </a>
+                  {/* New API 版权声明 - LICENSE 要求保留品牌标识和版权信息 */}
+                  <div className='flex items-center justify-center gap-1.5 text-[#999] text-[10px]'>
+                    <span>Powered by</span>
+                    <a
+                      href='https://github.com/QuantumNous/new-api'
+                      target='_blank'
+                      rel='noopener noreferrer'
+                      className='text-[#999] hover:text-[#666] transition-colors no-underline hover:underline'
+                      title='New API - AI Gateway & Management System'
+                    >
+                      New API
+                    </a>
+                  </div>
+                </div>
+              </div>
             </div>
           </Card>
         </div>
@@ -486,18 +515,22 @@ const RegisterForm = () => {
 
   const renderEmailRegisterForm = () => {
     return (
-      <div className='flex flex-col items-center'>
+      <div className='flex flex-col items-center apitu-hero-bg min-h-screen py-10 w-full'>
         <div className='w-full max-w-md'>
           <div className='flex items-center justify-center mb-6 gap-2'>
-            <img src={logo} alt='Logo' className='h-10 rounded-full' />
-            <Title heading={3} className='!text-gray-800'>
-              {systemName}
+            <div className='w-10 h-10'>
+              <div className='apitu-logo-mark'>
+                <span className='apitu-logo-letter'>A</span>
+              </div>
+            </div>
+            <Title heading={3} className='apitu-hero-title-main'>
+              APItu
             </Title>
           </div>
 
           <Card className='border-0 !rounded-2xl overflow-hidden'>
             <div className='flex justify-center pt-6 pb-2'>
-              <Title heading={3} className='text-gray-800 dark:text-gray-200'>
+              <Title heading={3} className='text-gray-800'>
                 {t('注 册')}
               </Title>
             </div>
@@ -656,6 +689,36 @@ const RegisterForm = () => {
                   </Link>
                 </Text>
               </div>
+
+              {/* 开源协议声明 - AGPL 要求（低调样式） */}
+              <div className='mt-4 pt-3 border-t border-gray-100'>
+                <div className='flex flex-col items-center gap-2'>
+                  {/* 你的 GitHub 仓库链接 */}
+                  <a
+                    href={import.meta.env.VITE_GITHUB_REPO_URL || 'https://github.com/zqxsss/FastVideo-Backend'}
+                    target='_blank'
+                    rel='noopener noreferrer'
+                    className='flex items-center gap-1.5 text-[#999] hover:text-[#666] transition-colors text-[11px] no-underline hover:underline'
+                    title='Open Source Project'
+                  >
+                    <IconGithubLogo size='small' style={{ fontSize: '12px', width: '12px', height: '12px' }} />
+                    <span>Open Source</span>
+                  </a>
+                  {/* New API 版权声明 - LICENSE 要求保留品牌标识和版权信息 */}
+                  <div className='flex items-center justify-center gap-1.5 text-[#999] text-[10px]'>
+                    <span>Powered by</span>
+                    <a
+                      href='https://github.com/QuantumNous/new-api'
+                      target='_blank'
+                      rel='noopener noreferrer'
+                      className='text-[#999] hover:text-[#666] transition-colors no-underline hover:underline'
+                      title='New API - AI Gateway & Management System'
+                    >
+                      New API
+                    </a>
+                  </div>
+                </div>
+              </div>
             </div>
           </Card>
         </div>
@@ -703,7 +766,7 @@ const RegisterForm = () => {
   };
 
   return (
-    <div className='relative overflow-hidden bg-gray-100 flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8'>
+    <div className='relative overflow-hidden apitu-hero-bg flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8'>
       {/* 背景模糊晕染球 */}
       <div
         className='blur-ball blur-ball-indigo'

@@ -16,7 +16,10 @@ version: '3.4' # For compatibility with older Docker versions
 
 services:
   new-api:
-    image: calciumion/new-api:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
+    # image: calciumion/new-api:latest  # 注释掉预构建镜像，改用本地构建
     container_name: new-api
     restart: always
     command: --log-dir /app/logs
@@ -32,6 +35,10 @@ services:
       - TZ=Asia/Shanghai
       - ERROR_LOG_ENABLED=true # 是否启用错误日志记录 (Whether to enable error log recording)
       - BATCH_UPDATE_ENABLED=true  # 是否启用批量更新 (Whether to enable batch update)
+      # Cookie 跨域配置示例：如果前端和 API 在不同子域名，使用顶级域共享 Cookie
+      # - COOKIE_SAME_SITE=None
+      # - COOKIE_SECURE=true
+      # - COOKIE_DOMAIN=.example.com  # 替换为你的实际域名
 #      - STREAMING_TIMEOUT=300  # 流模式无响应超时时间，单位秒，默认120秒，如果出现空补全可以尝试改为更大值 （Streaming timeout in seconds, default is 120s. Increase if experiencing empty completions）
 #      - SESSION_SECRET=random_string  # 多机部署时设置，必须修改这个随机字符串！！ （multi-node deployment, set this to a random string!!!!!!!）
 #      - SYNC_FREQUENCY=60  # Uncomment if regular database syncing is needed
